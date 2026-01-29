@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Community Resource Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <h1>Community Resource Hub</h1>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="resources.html">Resources</a></li>
+    <li><a href="submit.html">Submit a Resource</a></li>
+    <li><a href="references.html">References</a></li>
+  </ul>
+</nav>
+
+<header>
+  <h2>Supporting Our Community, One Resource at a Time</h2>
+  <p>
+    This website connects community members with local organizations, programs,
+    and services that provide support in education, health, food access, and more.
+  </p>
+</header>
+
+<section>
+  <h2>Highlighted Community Resources</h2>
+
+  <div class="card">
+    <h3>Community Food Pantry</h3>
+    <p>
+      Offers free groceries to families experiencing food insecurity.
+      Open weekly and accessible to all residents.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>Youth Learning Center</h3>
+    <p>
+      Provides after-school tutoring, homework help, and enrichment programs
+      for middle and high school students.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>Health & Wellness Clinic</h3>
+    <p>
+      Delivers low-cost medical and mental health services to uninsured
+      and underinsured community members.
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Community Resource Hub</p>
+</footer>
+
+</body>
+</html>
